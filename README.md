@@ -1,4 +1,4 @@
-# StelsNet_for_Android
+# StelsNet for Android
 StelsNet network tunneling client for Android devices
 ##  Установка на Android (7.0+)
 
