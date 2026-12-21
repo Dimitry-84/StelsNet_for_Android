@@ -7,7 +7,7 @@ StelsNet network tunneling client for Android devices
 * **Архитектура:** `arm64-v8a` (все современные смартфоны и планшеты)
 
 ### Быстрая установка
-1. Скачайте файл `StelsNet-client-v3-arm64-v8a-stable.apk` из раздела **Assets** ниже (или по [прямой ссылке] (https://github.com](https://github.com/Dimitry-84/StelsNet_for_Android/releases/download/v1.0.3/StelsNet-client-v3-arm64-v8a-stable.apk)).
+1. Скачайте файл `StelsNet-client-v3-arm64-v8a-stable.apk` из раздела **Assets** ниже (или по [прямой ссылке] (https://github.com/Dimitry-84/StelsNet_for_Android/releases/download/v1.0.3/StelsNet-client-v3-arm64-v8a-stable.apk)).
 2. Откройте скачанный `.apk`-файл через уведомление браузера или в приложении **«Файлы»** / **«Загрузки»**.
 3. Если система попросит разрешение, включите пункт **«Разрешить установку из этого источника»** (для вашего браузера или файлового менеджера) и нажмите **«Установить»**.
 4. Запустите **StelsNet**, введите 8-значный ключ подписки, выберите сервер (или оставьте автовыбор) и нажмите кнопку подключения — при первом запуске подтвердите системный запрос на создание VPN-соединения.
